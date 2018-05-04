@@ -1,0 +1,13 @@
+.Block macro
+latexmath::[$C = \alpha + \beta Y^{\gamma} + \epsilon$]
+
+.Delimited block
+[latexmath]
+++++
+\[C = \alpha + \beta Y^{\gamma} + \epsilon\]
+++++
+
+.Inline macro
+latexmath:[$C = \alpha + \beta Y^{\gamma} + \epsilon$]
+
+
