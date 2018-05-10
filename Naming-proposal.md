@@ -48,8 +48,8 @@ MCMC has the following components
   - Modified MH sampler or other types of multi-stage samplers (e.g, reversible jump MCMC), propose-accept in two or more stages. In modified MH sampler, we first propose-accept based on prior; and then propose-accept based on the whole posterior probability.         
 (When beta=1 is reached, and burn-in process is done, we can keep running sampler. Each sample generated (or collecting samples after certain number of jumps) presents a good sample pursuant to posterior distribution. Therefore, we could have more samples to generate PDF).    
   In sampler, I also make the proposal (jump) a selectable component, which could be
-  - GaussianProposal, whole scale is given by a+bR (R the acceptance rate), as Sarah did.  
-  - GaussianProposal, whole scale is given by exp[2.1(R-R*)] R* is the targeted acceptance rate (e.g., 0.234).  
+  - GaussianProposal, whose scale is given by a+bR (R the acceptance rate), as Sarah did.  
+  - GaussianProposal, whose scale is given by exp[2.1(R-R*)] R* is the targeted acceptance rate (e.g., 0.234).  
   - Proposals considering gradient or Hessian information
 
 - stat: records the statistics of sampling: invalid(out of range)/reject/acceptance (called as rejected/unlikely/accepted in 1.1; I would prefer to follow common Monte-Carlo notions to reserve reject for rejected proposals). 
