@@ -60,7 +60,7 @@ MCMC has the following components
 
 - annealer: the main processor, mpiAnnealer and cudaAnnealer are its implementations. 
 
-(I would prefer to use annealing or annealer for the beta process, as in simulated annealing. Tempering could mean another process, e.g, we run several ensembles of chains simultaneously and each ensemble with a different beta; after certain burn-in steps, we exchange ensembles using a Metropolis process, i.e, to swap samples from small betas to high betas and vice versa. I used this technique before, to simulate several sets of physical parameters in parallel. This method might be useful in Bayesian inversion as well: one benefit is to explore more parameters spaces (at smaller betas) and therefore to avoid converging to a local minimum.)     
+(I would prefer to use annealing or annealer for the beta process, as in simulated annealing. Tempering could mean another process, e.g, we run several ensembles of chains simultaneously and each ensemble with a different beta; after certain burn-in steps, we exchange ensembles using a Metropolis process, i.e, to swap samples from small betas to high betas and vice versa. I used this technique before, to simulate several sets of physical parameters in parallel. This method might be useful in Bayesian inversion as well: one benefit is to explore more parameter-space (e.g., larger proposal scales at smaller betas) and therefore to avoid converging to a local minimum.)     
 
 
 
