@@ -18,6 +18,7 @@ Likelihood has additional components
 ![img](http://latex.codecogs.com/svg.latex?P%28d%7C%5Ctheta%29%20%3D%20%5Cexp%5B-%5Cfrac12%7Cd-G%28%5Ctheta%29%7C%5ET%5Csigma_%5Cchi%5E%7B-1%7D%20%7Cd-G%28%5Ctheta%29%7C%5D)
 
  - forwardModel _d_<sub>pred</sub> = _G_(_&theta;_)
+ - data : observations
  - coVariance _&sigma;<sub>d</sub>_ (data covariance) and _&sigma;<sub>p</sub>_ (if forward model sensitivity is considered)
  - Norm: distance function between observation _d_ and prediction _d<sub>pred</sub>_. We only consider L2 now since this is the only form to include covariance.  
 
